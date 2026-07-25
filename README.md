@@ -1,2 +1,2 @@
-# faydal-programlar
+# faydalı-programlar
 Akademik yayın ve atıf raporlama programı
